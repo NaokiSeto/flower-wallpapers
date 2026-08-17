@@ -1,0 +1,19 @@
+# ★ このファイルを消さないこと。
+#
+# 母艦のグローバル除外（claude-config/.gitignore_global）が
+#     *.jpg   *.png   *.zip   *[0-9]×6以上
+# を弾いている。だがこのリポジトリは**画像そのものが中身**なので、
+# 打ち消さないと index.html だけが公開され、真っ白なギャラリーになる。
+#
+# リポジトリ内の .gitignore は core.excludesFile より優先されるので、
+# ここでの否定（!）が勝つ。
+
+!*.jpg
+!img/*.jpg
+!*.zip
+!flower-wallpapers.zip
+
+# 逆に、入れたくないもの
+Thumbs.db
+desktop.ini
+.DS_Store
